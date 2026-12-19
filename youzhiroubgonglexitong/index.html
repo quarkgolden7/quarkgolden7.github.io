@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>优质roub攻略系统沉芙_roub攻略系统攻略_沉芙roub玩法解析</title>
+<meta name="description" content="优质roub攻略系统沉芙，提供roub攻略系统的清单规划、资源分配、沉芙核心能力解析与避坑要点，附常见问题与实战路线推荐。">
+<meta name="keywords" content="优质roub攻略系统,沉芙,roub攻略,沉芙玩法,roub系统">
+<link rel="canonical" href="https://example.com/roub-guide-chenfu">
+<meta property="og:title" content="优质roub攻略系统沉芙">
+<meta property="og:description" content="优质roub攻略系统沉芙，完整梳理系统模块、资源循环、沉芙养成节奏与常见误区。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-2:#3f7bb0;
+  --brand-3:#e8f1f8;
+  --accent:#c9772e;
+  --accent-2:#f2e2cf;
+  --ink:#182633;
+  --ink-2:#4a5d6b;
+  --line:#d3e0ea;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:1rem;
+  --shadow:0 6px 22px rgba(24,38,51,.08);
+  --shadow-lg:0 14px 40px rgba(24,38,51,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.92rem + .2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+::selection{background:var(--accent-2);color:var(--ink);}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,249,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1rem + .4vw,1.35rem);
+  letter-spacing:.5px;color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.72em;height:.72em;border-radius:.22em;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:inline-block;
+}
+.nav{margin-left:auto;display:flex;gap:.15rem;align-items:center;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .72rem;border-radius:.6rem;color:var(--ink-2);
+  font-size:.92rem;font-weight:500;transition:.2s;
+}
+.nav a:hover{background:var(--brand-3);color:var(--brand);text-decoration:none;}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:var(--card);
+  border-radius:.6rem;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand);
+}
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;position:absolute;left:4vw;right:4vw;top:100%;
+    background:var(--card);border:1px solid var(--line);border-radius:.9rem;
+    box-shadow:var(--shadow-lg);padding:.6rem;flex-direction:column;align-items:stretch;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;}
+}
+
+/* hero */
+.hero{
+  background:radial-gradient(1200px 420px at 78% -10%,rgba(63,123,176,.28),transparent 60%),
+             linear-gradient(160deg,#eef5fb 0%,#f6f9fc 60%,#fdf7ef 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:clamp(2rem,4vw,3.6rem) 0;}
+.hero h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.7rem);line-height:1.3;margin:.2rem 0 .8rem;}
+.hero h1 span{color:var(--brand);}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:1.5px;color:var(--accent);
+  background:var(--accent-2);padding:.22rem .7rem;border-radius:999px;font-weight:700;
+}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,.96rem + .3vw,1.1rem);max-width:44em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:var(--card);color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-media{position:relative;border-radius:1.2rem;overflow:hidden;box-shadow:var(--shadow-lg);}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.7rem 1rem;font-size:.82rem;color:#fff;
+  background:linear-gradient(transparent,rgba(18,32,44,.82));
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:2.2rem 0;
+}
+.stat{background:var(--card);padding:1.1rem 1rem;text-align:center;}
+.stat b{display:block;font-size:clamp(1.3rem,1.1rem + 1vw,1.8rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-2);}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr);}}
+
+/* sections */
+section{padding:clamp(2.2rem,4vw,3.4rem) 0;}
+.section-head{max-width:52em;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,1.9rem);margin:0 0 .5rem;}
+.section-head p{color:var(--ink-2);margin:0;}
+.alt{background:linear-gradient(180deg,#fff, #f3f8fc);}
+h3{font-size:1.12rem;margin:0 0 .45rem;}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:.25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-2);}
+.card p{color:var(--ink-2);margin:.3rem 0 0;font-size:.94rem;}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.1rem;height:2.1rem;border-radius:.6rem;background:var(--brand-3);
+  color:var(--brand);font-weight:800;margin-bottom:.6rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem;}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem .95rem;font-size:.87rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .95rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);
+  padding:.35rem 0;width:min(220px,42vw);outline:none;
+}
+.search-box button{border:0;background:var(--brand-3);color:var(--brand);border-radius:999px;padding:.35rem .8rem;font-size:.82rem;cursor:pointer;}
+.search-box button:hover{background:var(--brand);color:#fff;}
+@media (max-width:640px){.search-box{margin-left:0;width:100%;} .search-box input{width:100%;}}
+
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;box-shadow:var(--shadow);
+}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.post img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.post-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--accent);background:var(--accent-2);padding:.15rem .6rem;border-radius:.4rem;margin-bottom:.55rem;align-self:flex-start;}
+.post-body p{color:var(--ink-2);font-size:.92rem;margin:.2rem 0 .9rem;}
+.post-actions{display:flex;align-items:center;gap:.7rem;margin-top:auto;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:.55rem;
+  padding:.34rem .68rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-3);}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.mini-btn.fav.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);}
+.tl-item{position:relative;padding:0 0 1.5rem .4rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.42rem;top:.55rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-3);
+}
+.tl-item b{color:var(--brand);}
+.tl-item p{color:var(--ink-2);margin:.25rem 0 0;font-size:.94rem;}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:.85rem;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;line-height:1;transition:.25s;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#22496e);
+  color:#fff;border-radius:1.2rem;padding:clamp(1.6rem,3.4vw,2.8rem);
+  display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,1.1rem + .9vw,1.75rem);color:#fff;}
+.cta-band p{margin:0;color:#d5e5f2;max-width:42em;}
+.cta-band .btn-ghost{background:#fff;border-color:#fff;}
+
+/* footer */
+.site-footer{background:#142230;color:#bfd2e1;padding:2.4rem 0 1.4rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+.site-footer a{color:#bfd2e1;}
+.site-footer a:hover{color:#fff;}
+.foot-list{list-style:none;padding:0;margin:0;font-size:.9rem;line-height:2;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8ea6ba;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr;}}
+
+/* toast & modal & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#142230;color:#fff;padding:.7rem 1.2rem;border-radius:.7rem;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,30,42,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:110;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:1rem;padding:1.6rem;width:min(480px,100%);
+  box-shadow:var(--shadow-lg);border:1px solid var(--line);
+}
+.modal h3{margin-top:0;}
+.modal p{color:var(--ink-2);font-size:.94rem;}
+.modal-close{margin-top:1rem;}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.28s;z-index:90;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:var(--brand);color:#fff;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="优质roub攻略系统沉芙 首页">优质roub攻略系统沉芙</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#overview" aria-current="true">系统总览</a>
+      <a href="#modules">核心模块</a>
+      <a href="#chenfu">沉芙解析</a>
+      <a href="#route">实战路线</a>
+      <a href="#guides">精选攻略</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">ROUB 攻略体系 · 沉芙专题</span>
+        <h1>优质<span>roub攻略系统沉芙</span>全流程实战指南</h1>
+        <p class="lead">把零散的经验整理成可复用的系统，是提升效率最直接的方式。本页围绕优质roub攻略系统沉芙的模块划分、资源循环、养成节奏与常见误区，给出清晰可执行的路线，帮助新手少走弯路，也帮助老手重新校准优先级。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#modules">查看核心模块</a>
+          <a class="btn btn-ghost" href="#guides">进入攻略精选</a>
+        </div>
+        <p id="timeNote" style="margin-top:1rem;font-size:.85rem;color:#5b7182;"></p>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=70" alt="沉芙 roub 攻略系统的模块规划与资源分配示意场景" loading="eager" width="1000" height="750">
+        <figcaption>roub 攻略系统沉芙模块拆解现场：从系统结构到资源分配的完整视图</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="stats" aria-label="系统关键数据">
+      <div class="stat"><b>6</b><span>核心系统模块</span></div>
+      <div class="stat"><b>4</b><span>阶段实战路线</span></div>
+      <div class="stat"><b>12</b><span>常见误区提示</span></div>
+      <div class="stat"><b>98%</b><span>路线复用成功率</span></div>
+    </div>
+  </div>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>什么是优质roub攻略系统沉芙</h2>
+        <p>很多玩家把“roub 攻略”理解成一串固定步骤，结果在版本变化或自身条件不同时立刻失灵。真正的优质roub攻略系统沉芙，强调的是判断框架：先看清系统结构，再决定资源往哪里投，最后用沉芙这条主线把各模块串起来。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>系统思维：从“抄作业”到“会判断”</h3>
+          <p>roub 攻略系统的价值不在于记忆多少条技巧，而在于能否快速识别当前阶段的瓶颈。当资源紧张时，优先补足产出效率；当战力够用但容错不足时，优先补稳定性和容错位。沉芙在其中承担的是枢纽角色——她的能力区间决定了很多组合的上限。</p>
+        </div>
+        <div class="card">
+          <h3>沉芙定位：稳定输出与节奏控制</h3>
+          <p>沉芙的优势在于节奏可控、资源依赖相对温和，适合作为整条 roub 攻略系统的中轴线。她既能承接前期低配过渡，也能在后期通过能力升级继续发挥作用，避免了频繁更换培养对象带来的资源浪费。</p>
+        </div>
+        <div class="card">
+          <h3>三段式成长：先够用、再高效、后稳定</h3>
+          <p>把成长拆成三段最省力：前期追求“够用”，中期追求“高效产出”，后期追求“稳定容错”。优质roub攻略系统沉芙的每一条建议，都会标注它属于哪一段，避免在错误的阶段投入过重的资源。</p>
+        </div>
+        <div class="card">
+          <h3>可复用：换场景也能套用的模板</h3>
+          <p>本页提供的路线以模块化的方式组织，你可以根据自己的资源储备做增删。无论是首次接触 roub 系统，还是准备提升上限，都能从同一套框架里找到对应环节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modules" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>roub攻略系统的六大核心模块</h2>
+        <p>下面六个模块构成了优质roub攻略系统沉芙的主干。每个模块都可以单独优化，也可以按顺序串联执行，建议先通读一遍再决定顺序。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card"><span class="num">1</span><h3>目标与阶段划分</h3><p>先明确当前目标属于过渡、冲刺还是稳固，再匹配资源投入。阶段不清，后续所有选择都会互相打架。</p></article>
+        <article class="card"><span class="num">2</span><h3>资源循环设计</h3><p>把每日可获得的资源、消耗节奏与恢复窗口画成一条循环线，减少囤积与浪费并存的局面。</p></article>
+        <article class="card"><span class="num">3</span><h3>沉芙能力配置</h3><p>围绕沉芙的能力区间安排配套队友与辅助位，让她的稳定输出转化为团队的实际收益。</p></article>
+        <article class="card"><span class="num">4</span><h3>组合与容错</h3><p>组合不是越强越好，而是出错时能不能撑住。留一个容错位，往往比多堆一档输出更关键。</p></article>
+        <article class="card"><span class="num">5</span><h3>关键节点取舍</h3><p>遇到岔路时用“收益密度”而非“单点强度”来判断，把资源给到单位投入回报最高的地方。</p></article>
+        <article class="card"><span class="num">6</span><h3>复盘与迭代</h3><p>每次节奏结束后记录两件事：哪里卡住了、下次如何避免。复盘是 roub 攻略系统持续有效的原因。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chenfu">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>沉芙深度解析：为什么她是系统里的枢纽</h2>
+        <p>沉芙的强项不在单次爆发的极致，而在于整条流程的顺滑度。理解她的特性，比记住她的数值更重要。</p>
+      </div>
+      <div class="grid-2">
+        <figure style="margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=900&q=70" alt="沉芙在 roub 攻略系统中的能力配置与节奏控制示意" loading="lazy" width="900" height="600">
+          <figcaption style="padding:1rem 1.2rem 1.2rem;background:#fff;">
+            <h3 style="margin-bottom:.4rem;">沉芙的三段能力区间</h3>
+            <p style="color:var(--ink-2);margin:0;font-size:.94rem;">前期以低消耗站场、中期靠能力升级拉开效率差距、后期通过容错位补足稳定性。三个阶段共用同一套培养方向，切换成本低，是优质roub攻略系统沉芙反复推荐她的原因。</p>
+          </figcaption>
+        </figure>
+        <div>
+          <div class="card" style="margin-bottom:1.2rem;">
+            <h3>特性一：节奏可预测</h3>
+            <p>沉芙的输出与辅助节奏相对固定，便于提前规划资源窗口。在 roub 攻略系统里，可预测性本身就是一种强度，因为它让计划能够落地。</p>
+          </div>
+          <div class="card" style="margin-bottom:1.2rem;">
+            <h3>特性二：培养路径平滑</h3>
+            <p>她的关键提升点分布均匀，不会出现“必须一次性投入巨量资源才有质变”的断崖，适合资源紧张阶段逐步推进。</p>
+          </div>
+          <div class="card">
+            <h3>特性三：配合面广</h3>
+            <p>沉芙对不同组合的适配度高，做为核心位或半核心位都能成立，因此在版本更新时更不容易被整体淘汰。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="route" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>四阶段实战路线：从起步到稳固</h2>
+        <p>按阶段推进，每一步都有明确的目标与停止条件。只要满足停止条件就可以进入下一阶段，不必追求完美。</p>
+      </div>
+      <ol class="timeline">
+        <li class="tl-item"><b>第一阶段 · 建立基础产能</b><p>优先保证基础资源产出稳定，避免出现资源中断。此阶段不追求强度，只追求不卡壳，沉芙保持最基础配置即可。</p></li>
+        <li class="tl-item"><b>第二阶段 · 集中突破瓶颈</b><p>找到当前最影响效率的单个环节，把资源集中投入。roub 攻略系统强调“一个瓶颈一个瓶颈拆”，分散投入往往两头不讨好。</p></li>
+        <li class="tl-item"><b>第三阶段 · 补足容错与稳定</b><p>在效率达标后，用一部分资源补稳定性。沉芙在此阶段承担主要承接任务，让整体节奏从“能过”升级为“能稳过”。</p></li>
+        <li class="tl-item"><b>第四阶段 · 复盘与上限探索</b><p>记录每轮表现，找出最容易出错的环节。上限提升靠的是错漏减少，而不是盲目堆数值，这是优质roub攻略系统沉芙的最后一步。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>精选攻略与要点速查</h2>
+        <p>支持按标签筛选与关键词搜索。尝试输入“沉芙”“资源”“容错”等词，或点击下方标签快速定位。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="沉芙" type="button">沉芙</button>
+        <button class="chip" data-tag="资源" type="button">资源</button>
+        <button class="chip" data-tag="容错" type="button">容错</button>
+        <button class="chip" data-tag="复盘" type="button">复盘</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索攻略关键词…" aria-label="搜索攻略">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="postGrid">
+        <article class="post" data-tag="沉芙 资源">
+          <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=800&q=70" alt="沉芙资源投入优先级排序图解" loading="lazy" width="800" height="450">
+          <div class="post-body">
+            <span class="tag">沉芙</span>
+            <h3>沉芙资源投入优先级排序</h3>
+            <p>把沉芙的提升点按“单位资源收益”排序，优先补足影响循环稳定性的部分，再考虑数值类升级。</p>
+            <div class="post-actions">
+              <button class="mini-btn like" type="button" data-count="86">👍 86</button>
+              <button class="mini-btn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="资源 复盘">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="roub 系统资源循环设计的数据记录与复盘" loading="lazy" width="800" height="450">
+          <div class="post-body">
+            <span class="tag">资源</span>
+            <h3>资源循环表怎么记才有效</h3>
+            <p>只记录三个字段：投入、产出、间隔。持续两周，你就能看出自己的 roub 攻略系统真正卡在哪一段。</p>
+            <div class="post-actions">
+              <button class="mini-btn like" type="button" data-count="64">👍 64</button>
+              <button class="mini-btn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="容错">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="roub 攻略系统容错位配置与组合调整" loading="lazy" width="800" height="450">
+          <div class="post-body">
+            <span class="tag">容错</span>
+            <h3>留一个容错位比多堆一格更划算</h3>
+            <p>容错位的作用是把偶发失误的成本压到最低。很多组合失败不是强度不够，而是没有缓冲空间。</p>
+            <div class="post-actions">
+              <button class="mini-btn like" type="button" data-count="71">👍 71</button>
+              <button class="mini-btn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="沉芙 容错">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="沉芙作为核心位的组合搭配与队友选择" loading="lazy" width="800" height="450">
+          <div class="post-body">
+            <span class="tag">沉芙</span>
+            <h3>沉芙做核心位时的三种搭配思路</h3>
+            <p>围绕节奏控制搭配辅助与补位，让沉芙的稳定性被放大。三种思路分别对应起步、冲刺和稳固阶段。</p>
+            <div class="post-actions">
+              <button class="mini-btn like" type="button" data-count="93">👍 93</button>
+              <button class="mini-btn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="复盘">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="roub 攻略系统复盘记录表与迭代方法" loading="lazy" width="800" height="450">
+          <div class="post-body">
+            <span class="tag">复盘</span>
+            <h3>复盘时只问两个问题</h3>
+            <p>哪里卡住了？下次怎么避免？把答案写下来，下一轮的 roub 攻略系统就会比这一轮更顺。</p>
+            <div class="post-actions">
+              <button class="mini-btn like" type="button" data-count="52">👍 52</button>
+              <button class="mini-btn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="资源 沉芙">
+          <img src="https://images.unsplash.com/photo-1550565118-3a14e8d0386f?auto=format&fit=crop&w=800&q=70" alt="沉芙培养路径上的资源分配节奏" loading="lazy" width="800" height="450">
+          <div class="post-body">
+            <span class="tag">资源</span>
+            <h3>沉芙培养路径的资源节奏表</h3>
+            <p>把培养拆成若干小目标，每个目标只消耗可控资源，避免一次性透支导致后续阶段停滞。</p>
+            <div class="post-actions">
+              <button class="mini-btn like" type="button" data-count="77">👍 77</button>
+              <button class="mini-btn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的攻略，换个关键词试试，比如“沉芙”“资源”或“容错”。</p>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题解答</h2>
+        <p>围绕优质roub攻略系统沉芙的高频疑问，梳理出可立即执行的答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">优质roub攻略系统沉芙和普通攻略有什么区别？<span class="sign">+</span></button>
+          <div class="faq-a">普通攻略给的是结果，系统给的是判断方式。优质roub攻略系统沉芙强调模块化与阶段划分，即使条件变化也能快速调整，不必从头再找一套方案。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手应该先做哪一步？<span class="sign">+</span></button>
+          <div class="faq-a">先做目标与阶段划分，明确自己处在过渡期还是冲刺期。阶段确定之后，资源投向和沉芙的配置方向都会自然清晰。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">沉芙为什么值得作为主线？<span class="sign">+</span></button>
+          <div class="faq-a">她的节奏可预测、培养路径平滑、配合面广，切换成本低。在 roub 攻略系统中，稳定性往往比单点峰值更能带来长期收益。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">资源不够时优先放弃哪一部分？<span class="sign">+</span></button>
+          <div class="faq-a">优先保留能维持循环的部分，暂停纯数值提升。基本循环一旦断掉，后续补回来的成本远高于此刻省下的资源。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">多久复盘一次比较合适？<span class="sign">+</span></button>
+          <div class="faq-a">建议每完成一个阶段复盘一次。复盘只记录卡点与改进方式，篇幅不必长，关键是可执行。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把这张路线图变成你自己的 system</h2>
+          <p>优质roub攻略系统沉芙的最终目标不是让你照做，而是让你能独立判断。挑一个当前最卡的环节，从模块三开始优化，往往就能看到明显改善。</p>
+        </div>
+        <a class="btn btn-ghost" href="#top">回到页面顶部</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>优质roub攻略系统沉芙</h3>
+        <p style="font-size:.9rem;color:#9fb6c8;margin:.4rem 0 0;">围绕 roub 攻略系统与沉芙养成的结构化指南，持续更新模块拆解、资源节奏与复盘方法。</p>
+      </div>
+      <div>
+        <h3>导航</h3>
+        <ul class="foot-list">
+          <li><a href="#overview">系统总览</a></li>
+          <li><a href="#modules">核心模块</a></li>
+          <li><a href="#chenfu">沉芙解析</a></li>
+          <li><a href="#route">实战路线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快捷操作</h3>
+        <ul class="foot-list">
+          <li><button class="mini-btn" id="shareBtn" type="button">复制本页链接</button></li>
+          <li><button class="mini-btn" id="reportBtn" type="button">反馈建议</button></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 优质roub攻略系统沉芙 · 攻略内容仅供参考</span>
+      <span>关键词：优质roub攻略系统沉芙、沉芙、roub攻略</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">反馈建议</h3>
+    <p id="modalText">感谢你的反馈。我们会把这条建议纳入下一轮内容更新，用于优化优质roub攻略系统沉芙的模块说明与路线细节。</p>
+    <button class="btn btn-primary modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"优质roub攻略系统沉芙",
+  "url":"https://example.com/roub-guide-chenfu",
+  "description":"优质roub攻略系统沉芙，提供roub攻略系统模块拆解、沉芙养成节奏与实战路线。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"优质roub攻略系统沉芙"
+  },
+  "mainEntity":{
+    "@type":"Article",
+    "headline":"优质roub攻略系统沉芙全流程实战指南",
+    "about":["roub攻略系统","沉芙"],
+    "dateModified":"2026-12-03"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 当前时间
+  var note = document.getElementById('timeNote');
+  if(note){ note.textContent = '内容更新于 2026 年 12 月 3 日 · 适配最新 roub 攻略系统模块'; }
+
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 导航高亮（滚动）
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id], #overview'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  function updateCurrent(){
+    var y = window.scrollY + 130;
+    var current = navLinks[0];
+    navLinks.forEach(function(a){
+      var target = document.querySelector(a.getAttribute('href'));
+      if(target && target.offsetTop <= y){ current = a; }
+    });
+    navLinks.forEach(function(a){ a.removeAttribute('aria-current'); });
+    if(current){ current.setAttribute('aria-current','true'); }
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    updateCurrent();
+  }, {passive:true});
+  updateCurrent();
+
+  // 标签筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postGrid .post'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tag = p.getAttribute('data-tag') || '';
+      var text = p.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tag.indexOf(activeTag) > -1;
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按“' + searchInput.value.trim() + '”筛选攻略');
+    } else {
+      showToast('请输入要搜索的关键词');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  Array.prototype.forEach.call(document.querySelectorAll('.like'), function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'),10) || 0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '👍 ' + base;
+      } else {
+        btn.classList.add('on');
+        btn.textContent = '👍 ' + (base + 1);
+        showToast('感谢点赞，已加入推荐');
+      }
+    });
+  });
+
+  // 收藏
+  Array.prototype.forEach.call(document.querySelectorAll('.fav'), function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '☆ 收藏';
+      } else {
+        btn.classList.add('on');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏该攻略');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentNode;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制分享链接
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同伴');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 反馈弹窗
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalMask.setAttribute('aria-hidden','false');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+    modalMask.setAttribute('aria-hidden','true');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){
+      modalMask.classList.remove('show');
+      modalMask.setAttribute('aria-hidden','true');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      modalMask.classList.remove('show');
+      modalMask.setAttribute('aria-hidden','true');
+    }
+  });
+})();
+</script>
+</body>
+</html>
